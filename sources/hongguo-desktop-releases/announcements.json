@@ -2,6 +2,18 @@
   "app_id": "cn.guoban.desktop-companion",
   "announcements": [
     {
+      "id": "windows-1-0-153-playback-speed",
+      "level": "info",
+      "placement": "all",
+      "publishedAt": 1795934136,
+      "expiresAt": 1797143736,
+      "title": "Windows 1.0.153 已上线，切集和拖动进度更快",
+      "summary": "常连看几集或回拖找剧情？旧版用户可在「设置 → 软件更新」直接升级。",
+      "body": "这次更新让播放器复用预先准备好的剧集。在一台 Windows 电脑上实播同一部 720p 剧集，三次切集到出画用时 0.13–0.57 秒，两次拖动后约 0.25 秒恢复。首次点播耗时仍受片源和网络影响。\n\n旧版用户可在「设置 → 软件更新」检查更新，或点击下方按钮下载安装包覆盖升级。登录和本机观看记录会沿用。",
+      "linkLabel": "下载 Windows 1.0.153",
+      "url": "https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/tag/v1.0.153"
+    },
+    {
       "id": "windows-1-0-152-playback-stability-upgrade",
       "title": "Windows 1.0.152 播放稳定性更新",
       "summary": "旧版在连续切剧或片源地址跳转时可能出现播放中断，请升级至 1.0.152。",
@@ -9,7 +21,7 @@
       "level": "warning",
       "placement": "all",
       "publishedAt": 1795862914,
-      "expiresAt": 1797072514,
+      "expiresAt": 1795934136,
       "linkLabel": "前往 1.0.152 更新",
       "url": "https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/tag/v1.0.152"
     },
@@ -134,5 +146,5 @@
       "url": "https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/tag/v1.0.28"
     }
   ],
-  "updatedAt": "2026-11-28T10:48:34Z"
+  "updatedAt": "2026-11-29T06:35:36Z"
 }

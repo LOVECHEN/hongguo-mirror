@@ -2,7 +2,9 @@
 
 红果桌面端是「渠道有数」独立维护的免费第三方红果短剧客户端。Windows 10 / 11 x64 电脑无需安卓模拟器，即可搜索剧名、选集、收藏和从本机历史继续观看。相关品牌与内容归各自权利方所有。
 
-**[下载 Windows 最新版 Setup](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/latest)** · [Windows 安装与排错](docs/WINDOWS-INSTALL.md) · [Mac 下载（M 系列及 Intel）](MAC.md) · [Android TV 下载（电视、盒子）](TV.md)
+**[下载 Windows 最新版 Setup](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/latest)** · [免模拟器安装](https://shiyuemenghui.top/help/install/#windows-compare) · [Windows 安装与排错](docs/WINDOWS-INSTALL.md) · [Mac 下载（M 系列及 Intel）](MAC.md) · [Android TV 下载（电视、盒子）](TV.md)
+
+**[Windows 1.0.153 · 切集与进度跳转提速](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/tag/v1.0.153)**　同机 720p 实测，连续三次切集用时 0.13–0.57 秒。旧版用户可在「设置 → 软件更新」直接升级。
 
 Windows 用户打开最新版发行页，下载文件名以 `-setup.exe` 结尾的安装包。分享本项目时可核对发行仓库账号 `waligoraamodio288-rgb/hongguo-desktop-releases`，或直接分享[固定最新版入口](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/latest)。
 
