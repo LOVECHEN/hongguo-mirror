@@ -2,6 +2,18 @@
   "app_id": "cn.guoban.desktop-companion",
   "announcements": [
     {
+      "id": "windows-1-0-155-home-recommendations",
+      "level": "info",
+      "placement": "all",
+      "publishedAt": 1796005021,
+      "expiresAt": 1797214621,
+      "title": "1.0.155 已修复首页「猜你喜欢」",
+      "summary": "首页也会按账号的追看和收藏推荐，换批时保持片单顺序。",
+      "body": "适用于 Windows x64 1.0.153 和 1.0.154。退出桌面版，再运行发布页上的更新包。更新成功后，已识别体裁的推荐卡片会显示 AI 剧、真人剧或漫剧。",
+      "linkLabel": "查看 1.0.155 首页推荐更新",
+      "url": "https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/tag/v1.0.155"
+    },
+    {
       "id": "windows-1-0-153-playback-speed",
       "level": "info",
       "placement": "all",
@@ -146,5 +158,5 @@
       "url": "https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/tag/v1.0.28"
     }
   ],
-  "updatedAt": "2026-11-29T06:35:36Z"
+  "updatedAt": "2026-11-30T02:17:01.998Z"
 }
