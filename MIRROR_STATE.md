@@ -7,5 +7,5 @@
 
 ## 源码快照对应的上游 commit
 
-- `N3urda/hongguoTV` @ `101dc559ccba` (2026-11-30T19:24:43+08:00)
-- `waligoraamodio288-rgb/hongguo-desktop-releases` @ `abc1a87c137e` (2026-11-30T10:17:03+08:00)
+- `N3urda/hongguoTV` @ `fd98dd055217` (2026-12-01T15:53:40+08:00)
+- `waligoraamodio288-rgb/hongguo-desktop-releases` @ `0f0cf85ed3a0` (2026-12-01T10:41:06+08:00)

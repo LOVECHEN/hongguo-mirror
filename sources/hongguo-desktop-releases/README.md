@@ -4,7 +4,7 @@
 
 **[下载 Windows 最新版 Setup](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/latest)** · [免模拟器安装](https://shiyuemenghui.top/help/install/#windows-compare) · [Windows 安装与排错](docs/WINDOWS-INSTALL.md) · [Mac 下载（M 系列及 Intel）](MAC.md) · [Android TV 下载（电视、盒子）](TV.md)
 
-**[Windows 1.0.153 · 切集与进度跳转提速](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/tag/v1.0.153)**　同机 720p 实测，连续三次切集用时 0.13–0.57 秒。旧版用户可在「设置 → 软件更新」直接升级。
+**[Windows 1.0.156 · 推荐启动反馈与切集续播](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/tag/v1.0.156)**　打开推荐较慢时会显示准备状态；下一集已有观看记录时，会从续播位置预热。旧版用户可在「设置 → 软件更新」升级。
 
 Windows 用户打开最新版发行页，下载文件名以 `-setup.exe` 结尾的安装包。分享本项目时可核对发行仓库账号 `waligoraamodio288-rgb/hongguo-desktop-releases`，或直接分享[固定最新版入口](https://github.com/waligoraamodio288-rgb/hongguo-desktop-releases/releases/latest)。
 
